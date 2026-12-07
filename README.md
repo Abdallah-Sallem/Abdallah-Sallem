@@ -170,15 +170,23 @@ Currently exploring how AI can move beyond generating answers to actually solvin
 </p>
 
 ---
+## 🌐 Websites I've Developed
+
+| Website | Description | Link |
+|---|---|---|
+| **IEEE ENIS – TecWeek** | Official TecWeek event website | [Visit Website](https://enis.ieee.tn/tecweek/) |
+| **IEEE ENIS Student Branch** | Official IEEE ENIS website | [Visit Website](https://enis.ieee.tn/) |
+| **IEEE Computer Society ENIS SBc** | Computer Society website | [Visit Website](https://computer-enis.ieee.tn/) |
 
 ## `$ featured-repositories`
 
 - [IEEE IAS ENIS Website](https://github.com/Abdallah-Sallem/IEEE-IAS-ENIS-Website)
-- [Zero Trust Architecture](https://github.com/Abdallah-Sallem/Zero-Trust-Architecture)
-- [Qalam Sense](https://github.com/Abdallah-Sallem/SDC-Tech-Challenge-QalamSense)
+- [RBA Sentinel](https://github.com/Abdallah-Sallem/sentinel_auth-rba)
+- [Qalam Sense](https://github.com/Abdallah-Sallem/Qalam-Sense)
 - [Blockchain Project](https://github.com/Abdallah-Sallem/Projet_Blockchain)
 - [Tecweek](https://github.com/Abdallah-Sallem/Tecweek)
-- [Subscription Manager](https://github.com/Abdallah-Sallem/Subscritption-Manager)
+- [TerraShield](https://github.com/Abdallah-Sallem/TerraShield)
+- [City Brain](https://github.com/Abdallah-Sallem/CivicSentinel)
 
 ---
 

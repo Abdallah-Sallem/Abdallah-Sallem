@@ -1,28 +1,202 @@
-# Hi, I'm Abdallah Sallem
 
-I'm a final-year Computer Engineering student at ENIS in Sfax, Tunisia. I'm interested in AI, cybersecurity and data engineering, especially how login and network data can inform security decisions.
+<!--
+  Abdallah Sallem | GitHub Profile README
+-->
 
-I'm looking for a **4–6 month end-of-studies internship (PFE) in 2027**.
+<h1 align="center">Hey, I'm Abdallah Sallem 👋</h1>
 
-## Selected projects
+<h3 align="center">
+  AI Engineer · Full-Stack Developer · Computer Engineering Student
+</h3>
 
-- **Zero Trust Policy Agent** — My team built a risk-based authentication prototype that uses login history and signals such as IP address, device, and time of day to decide whether to allow a login, require MFA, or deny access. We explored statistical scoring and machine learning for detecting unusual logins.
-- **AI architect** — Our team won first place at **Talan SummerCamp 2026** with a prototype that turns a building brief into an editable design. It combines constraint-based floor plan generation, retrieval of French building regulations, and cost estimation.
+<p align="center">
+  <a href="https://github.com/Abdallah-Sallem">
+    <img src="https://www.gitskins.com/api/section/hero?username=abdallah-sallem&theme=github-dark" alt="GitHub Profile Banner" />
+  </a>
+</p>
 
-<!-- Add repository or demo links to the project names when available. -->
+<p align="center">
+  <a href="https://github.com/Abdallah-Sallem">
+    <img src="https://img.shields.io/badge/GitHub-Abdallah--Sallem-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
-## Tools I work with
+---
 
-- **Programming** — Python, Java, C/C++, JavaScript, TypeScript
-- **Backend and data** — FastAPI, PostgreSQL, Microsoft Fabric
-- **Networking and security** — Linux, Wireshark, Nmap, GNS3
+## `$ whoami`
 
-## Microsoft certifications
+Computer Engineering student at **ENIS (National Engineering School of Sfax)**, passionate about building intelligent systems and exploring the intersection of AI, software engineering, and infrastructure.
 
-**DP-600** · **DP-700** · **AI-200**
+Currently interested in:
 
-## IEEE ENIS Student Branch
+- **AI Engineering:** LLMs, RAG, Machine Learning, and intelligent agents.
+- **Software Engineering:** Full-stack development, system architecture, and API design.
+- **Cloud & Infrastructure:** Distributed systems, Docker, and cloud technologies.
+- **Cybersecurity:** Zero Trust Architecture, behavioral analytics, and authentication systems.
 
-I help coordinate technical projects as Project Manager. I previously chaired the IEEE Computer Society ENIS Student Branch Chapter and helped organize Hello World 5.0, a team programming competition.
+Currently exploring how AI can move beyond generating answers to actually solving complex engineering problems.
 
-<!-- https://www.linkedin.com/in/abdallah-sallem/ -->
+---
+
+## `$ experience --list`
+
+**Full-Stack & AI Engineering Intern @ TALAN**  
+*Summer 2026*
+
+- Designed hybrid AI architectures combining LLMs, RAG, and deterministic computation.
+- Developed source-grounded RAG pipelines and AI-agent integrations.
+- Built backend components using Python, FastAPI, PostgreSQL, and Pydantic.
+- Developed constraint-based optimization engines using OR-Tools.
+
+**Networking Intern @ DATABOX – Groupe Telnet**  
+*Summer 2025*
+
+- Worked on enterprise networking fundamentals.
+- Configured and simulated VLAN, DHCP, and BGP infrastructures.
+- Used Cisco Packet Tracer for network validation and troubleshooting.
+
+---
+
+## `$ projects --featured`
+
+### 🧠 Neural Risk-Based Authentication
+**AI · Machine Learning · Cybersecurity**
+
+- Reproduced a research-based risk authentication approach using GPU acceleration.
+- Engineered 31M login records into behavioral and likelihood-based features.
+- Developed a Feedforward Neural Network (FNN) for authentication risk scoring.
+- Achieved 0.998 ROC-AUC against simulated attackers.
+
+### 🌆 City Brain – Autonomous Urban Control Layer
+**Distributed Systems · IoT · AI Agents**
+
+- Developed the decision layer of a multi-team smart city platform.
+- Integrated Kafka-based telemetry streams and MCP-based actuation.
+- Implemented cryptographic validation, safety invariants, and audit logging.
+- Validated the system with more than 1,000 tests and adversarial scenarios.
+
+### 📖 Qalam Sense – Adaptive Reading Assistance
+**AI · Computer Vision · Full-Stack**
+
+- Developed an adaptive reading platform designed for children with dyslexia.
+- Integrated browser-based eye tracking and gaze analytics.
+- Built adaptive reading interfaces supporting Arabic and French.
+- Focused on privacy-conscious processing and encrypted local persistence.
+
+### 🔐 Zero Trust Architecture
+**Cybersecurity · Machine Learning**
+
+- Exploring AI-driven risk-based authentication.
+- Applying behavioral analytics to login activity.
+- Designing adaptive access decisions based on contextual risk.
+
+---
+
+## `$ tech-stack --list`
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,ts,js" />
+</p>
+
+**AI & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+</p>
+
+`Scikit-learn` · `XGBoost` · `Pandas` · `Keras` · `RAG` · `LLMs` · `Pydantic AI` · `ChromaDB`
+
+**Backend & Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,spring,fastapi,html,css" />
+</p>
+
+**Cloud, DevOps & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,docker,linux,git,github,postgres,mysql,firebase" />
+</p>
+
+`Microsoft Fabric` · `Power BI` · `Kafka` · `MCP` · `OpenAPI`
+
+---
+
+## `$ certifications --list`
+
+- Microsoft Certified: Azure AI Cloud Developer Associate (AI-200)
+- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- Google Cybersecurity Professional Certificate
+
+---
+
+## `$ community --involvement`
+
+**IEEE Computer Society ENIS SBC — Chair**
+- Organized competitive programming events involving 120+ participants.
+
+**IEEE ENIS Student Branch — Project Manager**
+- Developed and maintained IEEE chapter websites.
+- Contributed to technical projects and community activities.
+
+**PYFAC 11 — Sponsoring Manager**
+- Secured 10 sponsors, including 3 new partnerships.
+- Automated outreach workflows using Microsoft Power Automate.
+
+---
+
+## `$ achievements`
+
+🏆 **1st Place** — TALAN SummerCamp 2026
+
+🥉 **3rd Place** — IProtect V8 CTF (Team of 5)
+
+---
+
+## `$ github --stats`
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=abdallah-sallem&theme=github-dark" alt="GitHub Statistics" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=abdallah-sallem&theme=github-dark" alt="Contribution Activity" />
+</p>
+
+---
+
+## `$ featured-repositories`
+
+- [IEEE IAS ENIS Website](https://github.com/Abdallah-Sallem/IEEE-IAS-ENIS-Website)
+- [Zero Trust Architecture](https://github.com/Abdallah-Sallem/Zero-Trust-Architecture)
+- [Qalam Sense](https://github.com/Abdallah-Sallem/SDC-Tech-Challenge-QalamSense)
+- [Blockchain Project](https://github.com/Abdallah-Sallem/Projet_Blockchain)
+- [Tecweek](https://github.com/Abdallah-Sallem/Tecweek)
+- [Subscription Manager](https://github.com/Abdallah-Sallem/Subscritption-Manager)
+
+---
+
+## `$ connect --with-me`
+
+<p align="center">
+  <a href="https://github.com/Abdallah-Sallem">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Building, breaking, learning, and building better."</i>
+</p>
+
+<p align="center">
+  <sub>Abdallah Sallem · Tunisia 🇹🇳</sub>
+</p>
